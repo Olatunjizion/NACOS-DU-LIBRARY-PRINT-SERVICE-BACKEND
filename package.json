@@ -1,0 +1,40 @@
+{
+  "name": "server",
+  "version": "1.0.50",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "INNGEST_DEV=1 bun run --watch src/index.ts",
+    "emit:types": "tsc -p tsconfig.types.json",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "bun run src/db/seed.ts",
+    "inngest:dev": "npx --ignore-scripts=false inngest-cli@latest dev -u http://localhost:3000/api/inngest"
+  },
+  "dependencies": {
+    "@elysia/openapi": "^1.4.16",
+    "@elysia/static": "^1.4.11",
+    "@elysiajs/cors": "^1.4.2",
+    "@neondatabase/serverless": "^1.2.0",
+    "@paystack/paystack-sdk": "^1.2.2",
+    "@sendbyte/node": "^0.3.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.9",
+    "drizzle-orm": "^1.0.0-rc.5",
+    "elysia": "latest",
+    "grammy": "^1.46.0",
+    "inngest": "^4.26.2",
+    "jsonwebtoken": "^9.0.3",
+    "pdf-lib": "^1.17.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/bun": "^1.4.4",
+    "@types/jsonwebtoken": "^9.0.10",
+    "drizzle-kit": "^1.0.0-rc.5",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9"
+  },
+  "module": "src/index.js"
+}
