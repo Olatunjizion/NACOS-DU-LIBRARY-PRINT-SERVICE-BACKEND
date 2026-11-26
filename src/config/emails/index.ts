@@ -14,7 +14,7 @@ export const sendVerificatiomEmail = async (user: Pick<User , 'email' | 'firstNa
     })
 
     return await sendbyte.emails.send({
-        from: 'NACOS DU LPS <onboarding@litepay.site>',
+        from: 'NACOS DU LPS <onboarding@nacosdominionuniversity.site>',
         to: user.email,
         subject,
         text,
